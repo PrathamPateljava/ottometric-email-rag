@@ -1,0 +1,11 @@
+Message-ID: <alex-misc-10@northwind.io>
+From: Ben Liu <ben.liu@northwind.io>
+To: Alex Rivera <alex.rivera@northwind.io>
+Subject: Roadmap doc comments
+Date: Tue, 03 Nov 2026 10:00:00 -0500
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Left comments on the H1 roadmap - mostly about sequencing RBAC before the aud=
+it log work.

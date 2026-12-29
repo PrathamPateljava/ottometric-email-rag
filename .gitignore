@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+secrets/
+reports/*.json
+.pytest_cache/
+.idea/
+*.egg-info/
+.DS_Store

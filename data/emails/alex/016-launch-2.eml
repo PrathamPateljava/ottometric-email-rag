@@ -1,0 +1,18 @@
+Message-ID: <alex-launch-2@northwind.io>
+From: Dev Patel <dev.patel@northwind.io>
+To:
+ Alex Rivera <alex.rivera@northwind.io>, Rachel Kim <rachel.kim@northwind.io>
+Subject: Re: Atlas 2.0 product launch plan - beta feedback
+Date: Fri, 30 Oct 2026 14:00:00 -0500
+In-Reply-To: <alex-launch-1@northwind.io>
+References: <alex-launch-1@northwind.io>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+First beta feedback from 18 of 25 customers: they love the new dashboard (NPS=
+ 52), but 6 reported
+slow load times on accounts with 10K+ records. We're adding pagination; fix l=
+ands next sprint.
+
+Dev

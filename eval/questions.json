@@ -1,0 +1,20 @@
+[
+  {"user": "alex", "question": "What did Sarah say about the Q4 budget?", "relevant": ["budget-1", "budget-3", "budget-4"]},
+  {"user": "alex", "question": "Show me emails discussing the API integration project", "relevant": ["api-1", "api-2", "api-3", "api-4", "api-5"]},
+  {"user": "alex", "question": "When did I last hear from the marketing team?", "relevant": ["mkt-4"]},
+  {"user": "alex", "question": "Summarize all conversations about the product launch", "relevant": ["launch-1", "launch-2", "launch-3", "launch-4", "launch-5"]},
+  {"user": "alex", "question": "How much did the Product team get approved for Q4?", "relevant": ["budget-3"]},
+  {"user": "alex", "question": "Why was the Atlas 2.0 launch date moved?", "relevant": ["launch-3"]},
+  {"user": "alex", "question": "What is the sandbox rate limit for PayFlow?", "relevant": ["api-2"]},
+  {"user": "alex", "question": "When does the PayFlow v2 sandbox get deprecated and what changes in v3?", "relevant": ["api-3"]},
+  {"user": "alex", "question": "How is webhook security handled in the payments integration?", "relevant": ["api-4"]},
+  {"user": "alex", "question": "Who owns the go/no-go meeting for the launch?", "relevant": ["launch-4", "launch-5"]},
+  {"user": "alex", "question": "What were the results of the October webinar?", "relevant": ["mkt-2"]},
+  {"user": "alex", "question": "Are we over budget on cloud costs?", "relevant": ["budget-4", "budget-5"]},
+  {"user": "alex", "question": "What did beta customers think of the new dashboard?", "relevant": ["launch-2"]},
+  {"user": "alex", "question": "When is the production go-live for payments?", "relevant": ["api-5", "api-4"]},
+  {"user": "alex", "question": "When is the holiday party?", "relevant": ["misc-2"]},
+  {"user": "jordan", "question": "What did Sarah say about the Q4 budget?", "relevant": ["budget-1", "budget-2"]},
+  {"user": "jordan", "question": "What price change is MediSupply proposing?", "relevant": ["vendor-1"]},
+  {"user": "jordan", "question": "What do I own for the audit prep?", "relevant": ["audit-1"]}
+]

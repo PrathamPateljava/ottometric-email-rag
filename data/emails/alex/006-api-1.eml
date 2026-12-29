@@ -1,0 +1,25 @@
+Message-ID: <alex-api-1@northwind.io>
+From: Dev Patel <dev.patel@northwind.io>
+To:
+ Alex Rivera <alex.rivera@northwind.io>, Lena Okafor <lena.okafor@payflow.com>
+Subject: PayFlow API integration - kickoff notes
+Date: Tue, 22 Sep 2026 13:00:00 -0500
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Alex, Lena,
+
+Notes from today's kickoff for the PayFlow API integration project:
+
+Scope:
+1. OAuth 2.0 client-credentials auth against the PayFlow API
+2. Payment intent creation + refunds
+3. Webhooks for payment status (signed with HMAC-SHA256)
+4. Sandbox testing, then production rollout
+
+Owners: Dev (Northwind engineering), Lena (PayFlow partner engineering), Alex=
+ (product sign-off).
+Target: staging complete by mid-November, production in early December.
+
+Dev

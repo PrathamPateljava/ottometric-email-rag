@@ -1,0 +1,18 @@
+[project]
+name = "emailrag"
+version = "0.1.0"
+description = "Local, private RAG over email with Postgres/pgvector, HuggingFace embeddings and an Ollama-served LLM"
+requires-python = ">=3.11"
+
+[project.scripts]
+emailrag = "emailrag.cli:app"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["emailrag*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

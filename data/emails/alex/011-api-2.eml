@@ -1,0 +1,22 @@
+Message-ID: <alex-api-2@northwind.io>
+From: Lena Okafor <lena.okafor@payflow.com>
+To: Dev Patel <dev.patel@northwind.io>, Alex Rivera <alex.rivera@northwind.io>
+Subject: Re: PayFlow API integration - status update
+Date: Fri, 09 Oct 2026 15:20:00 -0500
+In-Reply-To: <alex-api-1@northwind.io>
+References: <alex-api-1@northwind.io>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Dev, Alex,
+
+Status on our side:
+- OAuth flow is working in sandbox.
+- Webhook retries are failing because your endpoint returns 301 instead of 20=
+0 - please make sure the
+  URL has the trailing slash.
+- Reminder that the sandbox rate limit is 100 requests/second per client.
+
+Lena Okafor
+Partner Engineering, PayFlow

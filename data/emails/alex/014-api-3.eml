@@ -1,0 +1,20 @@
+Message-ID: <alex-api-3@northwind.io>
+From: Lena Okafor <lena.okafor@payflow.com>
+To: Dev Patel <dev.patel@northwind.io>, Alex Rivera <alex.rivera@northwind.io>
+Subject: Action needed: PayFlow sandbox v2 deprecation
+Date: Wed, 28 Oct 2026 10:15:00 -0500
+In-Reply-To: <alex-api-1@northwind.io>
+References: <alex-api-1@northwind.io>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi both,
+
+Heads up: PayFlow is deprecating the v2 sandbox on November 15. Your integrat=
+ion needs to move to the
+v3 API before then. Main changes are the new idempotency-key header and the r=
+enamed refund endpoint
+(/v3/refunds). I'd estimate 3-4 days of work.
+
+Lena

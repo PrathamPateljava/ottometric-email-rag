@@ -1,0 +1,19 @@
+Message-ID: <alex-api-5@northwind.io>
+From: Dev Patel <dev.patel@northwind.io>
+To: Alex Rivera <alex.rivera@northwind.io>,
+ Lena Okafor <lena.okafor@payflow.com>, Rachel Kim <rachel.kim@northwind.io>
+Subject: Re: PayFlow API integration - production go-live Dec 9
+Date: Thu, 03 Dec 2026 11:00:00 -0500
+In-Reply-To: <alex-api-1@northwind.io>
+References: <alex-api-1@northwind.io>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Load test passed (sustained 85 req/s, p99 latency 240 ms) and the security re=
+view signed off
+on webhook verification. We're go for production on Tuesday December 9 at 10a=
+m ET, behind a feature
+flag for 10% of customers first.
+
+Dev

@@ -1,0 +1,26 @@
+Message-ID: <alex-budget-4@northwind.io>
+From: Sarah Chen <sarah.chen@northwind.io>
+To: Alex Rivera <alex.rivera@northwind.io>, Dev Patel <dev.patel@northwind.io>,
+ Priya Nair <priya.nair@northwind.io>
+Subject: Q4 budget mid-quarter review
+Date: Fri, 20 Nov 2026 14:30:00 -0500
+In-Reply-To: <alex-budget-1@northwind.io>
+References: <alex-budget-1@northwind.io>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi all,
+
+Mid-quarter check on the Q4 budget:
+
+- We're 8% under on travel, nice work.
+- AWS is running $23K over plan, mostly the staging environment for the API i=
+ntegration. Dev, can we
+  shut down the old v2 sandbox cluster?
+- Product is on track. Alex, please defer the second round of beta incentives=
+ to Q1 if you can.
+
+Overall we're forecasting to land within 2% of the $1.2M target.
+
+Sarah
